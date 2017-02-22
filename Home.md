@@ -1,0 +1,2 @@
+Welcome to the excellente wiki!
+Excellente salon is run by professionals with 20 years in experience. We offer make-up, hair rebonding, hair coloring, perming. Located in the heart of the city in Tanjay City, Negros Oriental Philippines.
